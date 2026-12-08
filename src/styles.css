@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root{font-family:'DM Sans',sans-serif;color:#172033;background:#f5f7fb;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px}
+button,input,select{font:inherit}
+.page-shell{max-width:1080px;margin:0 auto;padding:0 28px 36px}
+.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e8ebf2}
+.brand{display:flex;align-items:center;gap:10px;font-family:Manrope,sans-serif;font-weight:800;font-size:19px;letter-spacing:-.5px}
+.brand-icon,.result-icon{display:grid;place-items:center;background:#e9edff;color:#4d5bd4;border-radius:10px;width:36px;height:36px}
+.topbar-note{font-size:12px;color:#8a93a6}
+.intro{text-align:center;padding:54px 0 34px}
+.eyebrow{font-size:10px;letter-spacing:1.7px;font-weight:700;color:#5b67d8}
+h1,h2,p{margin-top:0}
+h1{font-family:Manrope,sans-serif;font-size:clamp(30px,5vw,42px);letter-spacing:-1.6px;margin:10px 0 10px}
+.intro p{font-size:14px;color:#788297;margin-bottom:0}
+.calculator-card{display:grid;grid-template-columns:1.05fr .95fr;background:white;border:1px solid #e9edf4;border-radius:20px;overflow:hidden;box-shadow:0 18px 55px rgba(31,45,80,.07)}
+.form-panel{padding:34px 38px 38px}
+.panel-heading{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:28px}
+h2{font:700 19px Manrope,sans-serif;margin-bottom:5px;letter-spacing:-.4px}
+.panel-heading p{font-size:12px;color:#8992a4;margin:0}
+.reset-button{display:flex;align-items:center;gap:6px;border:0;background:#f4f5fa;color:#667087;border-radius:8px;padding:8px 11px;font-size:11px;cursor:pointer}
+label{display:block;font-size:12px;font-weight:600;color:#39445a;margin-bottom:9px}
+.input-wrap{height:48px;border:1px solid #e1e6ef;border-radius:9px;display:flex;align-items:center;gap:10px;padding:0 13px;color:#8c96aa;transition:border .2s,box-shadow .2s}
+.input-wrap:focus-within{border-color:#6874df;box-shadow:0 0 0 3px rgba(104,116,223,.1)}
+.input-wrap input{width:100%;border:0;outline:0;color:#1c263b;background:transparent;font-size:14px;font-weight:600}
+.input-wrap input::-webkit-inner-spin-button,.input-wrap input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.input-wrap input[type=number]{-moz-appearance:textfield}
+.input-suffix{white-space:nowrap;font-size:11px;color:#8b94a7}
+.label-row{margin-top:22px}
+.tenure-row{display:flex;gap:10px}
+.tenure-input{flex:1}
+.tenure-row select{width:118px;border:1px solid #e1e6ef;border-radius:9px;padding:0 12px;color:#354057;background:white;outline:0}
+.error{color:#c43d4d;font-size:11px;margin:7px 0 0}
+.helper-note{font-size:11px;color:#929bad;margin-top:20px}
+.result-panel{background:#f7f8ff;padding:36px 38px;display:flex;flex-direction:column}
+.result-heading{display:flex;align-items:center;gap:10px;color:#68738c;font-size:10px;letter-spacing:1.2px;font-weight:700}
+.result-icon{width:32px;height:32px;border-radius:9px}
+.emi-value{font:800 clamp(29px,4vw,37px) Manrope,sans-serif;letter-spacing:-1.4px;color:#222d4b;margin-top:27px;white-space:nowrap}
+.emi-value small{font:500 12px 'DM Sans',sans-serif;letter-spacing:0;color:#8a93a6}
+.result-caption{font-size:11px;color:#929bad;margin:5px 0 22px}
+.result-divider{height:1px;background:#e5e8f2;margin-bottom:18px}
+.metric{display:flex;justify-content:space-between;gap:12px;margin:0 0 16px;font-size:12px;color:#7e889c}
+.metric strong{color:#303b55;font-size:12px;font-weight:700}
+.cost-bar{height:8px;display:flex;overflow:hidden;border-radius:10px;background:#e7eaf5;margin-top:8px}
+.cost-bar span:first-child{background:#6672dc}
+.cost-bar span:last-child{background:#f0b65d}
+.legend{display:flex;gap:18px;margin-top:12px;color:#8992a5;font-size:10px}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.principal-dot{background:#6672dc}.interest-dot{background:#f0b65d}
+.disclaimer{font-size:10px;line-height:1.6;color:#9aa2b1;margin:26px 0 0}
+.invalid-state{font-size:13px;color:#8b94a7;line-height:1.6;padding:30px 0}
+footer{text-align:center;font-size:10px;color:#a0a8b6;padding:25px 0}
+@media(max-width:700px){.page-shell{padding:0 16px 24px}.topbar{height:64px}.topbar-note{display:none}.intro{padding:40px 0 26px}.calculator-card{grid-template-columns:1fr}.form-panel,.result-panel{padding:27px 23px}.result-panel{min-height:340px}.emi-value{font-size:34px}}
